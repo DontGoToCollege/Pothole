@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.1 (2026-11-28)
+
+Pothole uses about a quarter of the memory it did: around 40 MB instead of 165 MB while it sits in the tray, and around 80 MB instead of 210 MB with the window open. The program file is bigger (138 MB instead of 67 MB), because it's no longer compressed: unpacking it is what used the extra memory.
+
 ## 0.3.0 (2026-11-25)
 
 The dashboard chart can now show the last 60 minutes, 24 hours, 30 days, 12 months or 5 years: pick Minute, Hour, Day, Month or Year above the chart (Pothole remembers your choice). Daily counts are now kept for good so the month and year views fill in over time; counts from before this version carry over.

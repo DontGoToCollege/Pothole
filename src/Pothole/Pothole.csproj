@@ -11,7 +11,7 @@
     <AssemblyName>Pothole</AssemblyName>
     <ApplicationIcon>Pothole.ico</ApplicationIcon>
     <LangVersion>latest</LangVersion>
-    <Version>0.3.0</Version>
+    <Version>0.3.1</Version>
     <Authors>DontGoToCollege</Authors>
     <Product>Pothole</Product>
     <Description>Simple ad-blocking DNS server for your home network</Description>
@@ -23,8 +23,9 @@
     <SelfContained>true</SelfContained>
     <PublishSingleFile>true</PublishSingleFile>
     <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
-    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
-    <PublishReadyToRun>true</PublishReadyToRun>
+    <!-- No compression: a compressed single file unpacks the whole framework into private RAM (165 MB vs 52 MB measured 2026-11-28).
+         No ReadyToRun: same RAM, 16 MB smaller exe. -->
+    <EnableCompressionInSingleFile>false</EnableCompressionInSingleFile>
   </PropertyGroup>
 
   <ItemGroup>

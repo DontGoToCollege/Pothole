@@ -67,6 +67,8 @@ public sealed class Filter
             App.Log($"Loaded {src.Name}: {count:N0} domains ({set.Count - before:N0} new)");
         }
         _lists = set;
+        // hand the parsing garbage and the old list back to Windows instead of keeping it reserved
+        GC.Collect(2, GCCollectionMode.Aggressive, blocking: true, compacting: true);
     }
 
     /// <summary>Reads hosts files ("0.0.0.0 ads.com"), plain domain lists and Adblock rules ("||ads.com^").</summary>
