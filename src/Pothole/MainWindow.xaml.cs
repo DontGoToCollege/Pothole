@@ -26,7 +26,9 @@ public partial class MainWindow : Window
         StartWithWindowsBox.IsChecked = s.StartWithWindows;
         AutoStartBox.IsChecked = s.StartServerOnLaunch;
         CloseToTrayBox.IsChecked = s.CloseToTray;
-        AboutText.Text = $"Pothole {typeof(App).Assembly.GetName().Version?.ToString(3)}   ·   Data: {App.DataDir}";
+        Title = $"Pothole {typeof(App).Assembly.GetName().Version?.ToString(3)}";
+        HeaderText.Text = Title;
+        AboutText.Text = $"{Title}   ·   Data: {App.DataDir}";
         RefreshCustomLists();
         foreach (RadioButton r in SpanButtons.Children) r.IsChecked = (string)r.Tag == s.ChartSpan.ToString();
 

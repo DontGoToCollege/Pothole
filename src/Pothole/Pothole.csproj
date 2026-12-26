@@ -4,6 +4,7 @@
     <OutputType>WinExe</OutputType>
     <TargetFramework>net8.0-windows</TargetFramework>
     <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
     <ImplicitUsings>enable</ImplicitUsings>
     <UseWPF>true</UseWPF>
     <UseWindowsForms>true</UseWindowsForms>
@@ -11,7 +12,7 @@
     <AssemblyName>Pothole</AssemblyName>
     <ApplicationIcon>Pothole.ico</ApplicationIcon>
     <LangVersion>latest</LangVersion>
-    <Version>0.3.1</Version>
+    <Version>0.3.2</Version>
     <Authors>DontGoToCollege</Authors>
     <Product>Pothole</Product>
     <Description>Simple ad-blocking DNS server for your home network</Description>

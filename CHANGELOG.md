@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.2 (2026-12-26)
+
+The window title and the heading show the version number.
+
 ## 0.3.1 (2026-11-28)
 
 Pothole uses about a quarter of the memory it did: around 40 MB instead of 165 MB while it sits in the tray, and around 80 MB instead of 210 MB with the window open. The program file is bigger (138 MB instead of 67 MB), because it's no longer compressed: unpacking it is what used the extra memory.
